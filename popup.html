@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8">
+<style>
+body{width:280px;margin:0;padding:16px;background:#141a2a;color:#e8ecf5;font:13px/1.45 system-ui}
+h1{font-size:15px;margin:0 0 10px}
+#px{display:flex;gap:4px;margin-bottom:10px}
+#px i{width:14px;height:14px;background:#2a344f}
+#px i.on{background:#ffd43b}
+#px i.on:nth-child(-n+3){background:#4b8bbe}
+input,textarea,button{box-sizing:border-box;width:100%;margin-top:8px;padding:8px;border:1px solid #2a344f;border-radius:6px;background:#1e263b;color:inherit;font:inherit}
+textarea{height:100px;font-family:monospace}
+button{cursor:pointer}
+.go{background:#ffd43b;color:#141a2a;border:0;font-weight:600}
+a{display:block;margin-top:8px;color:#ffd43b}
+[hidden]{display:none!important}
+</style>
+<h1>Pydle Commit</h1>
+<div id="px"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div id="msg" role="status">Starting</div>
+<a id="link" target="_blank" hidden>View commit on GitHub</a>
+<div id="paste" hidden><textarea id="code" placeholder="Paste your solution"></textarea><button class="go" id="send">Commit solution</button></div>
+<div id="setup" hidden><input id="repo" placeholder="username/repo"><input id="token" type="password" placeholder="GitHub token"><button class="go" id="save">Save settings</button></div>
+<button id="repick">Re-pick puzzle area</button>
+<script src="popup.js"></script>
