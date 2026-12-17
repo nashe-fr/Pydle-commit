@@ -163,9 +163,10 @@ chrome.storage.local.get(['repo', 'token']).then(c => { $('#repo').value = c.rep
 
 let taps = 0;
 $('#px').onclick = () => {
-  if (++taps === 6) {
-    $('#px').style.filter = 'hue-rotate(260deg)';
-    $('#msg').textContent = 'You found the hidden pixels.';
-  }
+  if (++taps !== 6) return;
+  document.querySelectorAll('#px i').forEach((p, i) => {
+    p.textContent = 'emkayy'[i];
+    p.style.cssText = 'background:#ffd43b;color:#141a2a;font:bold 11px/14px monospace;text-align:center';
+  });
 };
 
