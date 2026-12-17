@@ -170,3 +170,4 @@ $('#px').onclick = () => {
   });
 };
 
+console.log('%cWhy you reading my code for, huh??', 'color:#FF0000;font-size:16px');
