@@ -160,3 +160,12 @@ $('#repick').onclick = async () => {
   main();
 };
 chrome.storage.local.get(['repo', 'token']).then(c => { $('#repo').value = c.repo || ''; $('#token').value = c.token || ''; main(); });
+
+let taps = 0;
+$('#px').onclick = () => {
+  if (++taps === 6) {
+    $('#px').style.filter = 'hue-rotate(260deg)';
+    $('#msg').textContent = 'You found the hidden pixels.';
+  }
+};
+
